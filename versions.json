@@ -4,12 +4,56 @@
   "upstream_license": "GPL-2.0-only",
   "packaging_license": "MIT",
   "upstream_version": "12.4",
+  "changelog_version": "12.4",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
+  "sizes_mb": {
+    "amd64": "343.0",
+    "arm64": "304.1"
+  },
   "signed": true,
   "slsa_provenance": true,
+  "components": {
+    "Jellyfin": "12.4",
+    "Base OS": "Debian 13.8 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+  "debian_version": "13.8",
+  "build_date": "2026-12-14",
+  "built_at_utc": "2026-12-14T05:39:21Z",
+  "image_digest": "dgcosenza/jellyfin@sha256:8a5181ad41b083f0b86c8b711aac5d98e6959b0ea48a8c6f6db7cc99aa7a5b90",
+  "ghcr_digest": "ghcr.io/dgcosenza/jellyfin@sha256:8a5181ad41b083f0b86c8b711aac5d98e6959b0ea48a8c6f6db7cc99aa7a5b90",
   "fixable_critical_high": 0,
-  "unfixed_cves": []
+  "unfixed_cves": [
+    "CVE-2025-69720",
+    "CVE-2026-113351",
+    "CVE-2026-115506",
+    "CVE-2026-117610",
+    "CVE-2026-118370",
+    "CVE-2026-119373",
+    "CVE-2026-119374",
+    "CVE-2026-119379",
+    "CVE-2026-12064",
+    "CVE-2026-137992",
+    "CVE-2026-16742",
+    "CVE-2026-24882",
+    "CVE-2026-54369",
+    "CVE-2026-6653",
+    "CVE-2026-74860",
+    "CVE-2026-76642",
+    "CVE-2026-78408",
+    "CVE-2026-78409",
+    "CVE-2026-78410",
+    "CVE-2026-8458",
+    "CVE-2026-86138",
+    "CVE-2026-86140",
+    "CVE-2026-86142",
+    "CVE-2026-86143",
+    "CVE-2026-86144",
+    "CVE-2026-88806",
+    "CVE-2026-9538"
+  ]
 }
