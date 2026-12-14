@@ -1,0 +1,11 @@
+title = "Gitleaks configuration for dgcosenza/jellyfin-docker"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Official Jellyfin Team APT release signing key fingerprint"
+regexTarget = "secret"
+regexes = [
+  '''^4918AABC486CA052358D778D49023CD01DE21A7B$''',
+]
