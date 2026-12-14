@@ -38,5 +38,5 @@ HEALTH="$(docker exec "$NAME" curl -fsS http://127.0.0.1:8096/health)"
 test "$HEALTH" = "Healthy"
 INFO="$(docker exec "$NAME" curl -fsS http://127.0.0.1:8096/System/Info/Public)"
 grep -q '"Version"' <<< "$INFO"
-docker exec "$NAME" /usr/lib/jellyfin-ffmpeg/ffmpeg -version | head -n 1
+docker exec "$NAME" /usr/lib/jellyfin-ffmpeg/ffmpeg -version >/dev/null
 echo "Smoke test passed."
