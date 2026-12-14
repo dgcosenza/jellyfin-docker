@@ -60,7 +60,7 @@ RUN set -eux; \
     groupadd --gid 1000 jellyfin; \
     useradd --uid 1000 --gid 1000 --home-dir /config --no-create-home --shell /usr/sbin/nologin jellyfin; \
     install -d -o jellyfin -g jellyfin -m 0750 /config /cache /media; \
-    VER="$(/usr/bin/jellyfin --version || true)"; \
+    VER="$(/usr/bin/jellyfin --version 2>&1 || true)"; \
     echo "${VER}" | grep -q "Jellyfin"; \
     test -x /usr/lib/jellyfin-ffmpeg/ffmpeg; \
     /usr/lib/jellyfin-ffmpeg/ffmpeg -version >/dev/null
