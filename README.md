@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--only-green?logo=opensourceinitiative&logoColor=white)](https://github.com/jellyfin/jellyfin/blob/master/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/jellyfin-docker?logo=github)](https://github.com/dgcosenza/jellyfin-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A hardened, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Jellyfin](https://jellyfin.org/) — 100% open-source media server installed from the official GPG-verified Jellyfin Debian 13 repository with `jellyfin-ffmpeg8` and VAAPI drivers. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/jellyfin`), **
 | `<version>` (e.g. `12.4`) | Moving | Latest Debian 13 rebuild of that Jellyfin release. |
 | `12` | Moving | Latest verified Jellyfin 12.x build. |
 | `latest` | Moving | Latest verified Jellyfin build. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
