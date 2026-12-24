@@ -60,10 +60,10 @@ A hardened, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image o
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 343.0 MB, arm64: 304.1 MB` |
-| Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/jellyfin@sha256:e2a53d310fe2ace0fc96921c8059b8f841adf17ad6cab9a1ac9a6111d9e18e8e` |
-| GHCR mirror | `ghcr.io/dgcosenza/jellyfin@sha256:e2a53d310fe2ace0fc96921c8059b8f841adf17ad6cab9a1ac9a6111d9e18e8e` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/jellyfin@sha256:e2a53d310fe2ace0fc96921c8059b8f841adf17ad6cab9a1ac9a6111d9e18e8e` |
+| Last verified build (UTC) | `2026-12-24` |
+| Published multi-arch digest | `dgcosenza/jellyfin@sha256:d8fa356d89b0bf39f7cee445611e140b2febb2df7fce09987cb88ae08e79bc91` |
+| GHCR mirror | `ghcr.io/dgcosenza/jellyfin@sha256:d8fa356d89b0bf39f7cee445611e140b2febb2df7fce09987cb88ae08e79bc91` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/jellyfin@sha256:d8fa356d89b0bf39f7cee445611e140b2febb2df7fce09987cb88ae08e79bc91` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
 
