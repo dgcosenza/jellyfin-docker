@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/jellyfin` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [12.4] - 2026-12-26
+
+### Automated Daily Build
+- Verified components: Jellyfin `12.4`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (35 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/jellyfin@sha256:ffac5ab01dcb8997bd98d740fd3cc47ec450be4a92078cad128c10472b29e1f8` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [12.4] - 2026-12-25
 
 ### Automated Daily Build
