@@ -60,14 +60,14 @@ A hardened, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image o
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 343.4 MB, arm64: 304.5 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/jellyfin@sha256:275c7635b52a1c73250a3c7655bc82e4fa97cda34b2cc825390f900ca611656a` |
-| GHCR mirror | `ghcr.io/dgcosenza/jellyfin@sha256:275c7635b52a1c73250a3c7655bc82e4fa97cda34b2cc825390f900ca611656a` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/jellyfin@sha256:275c7635b52a1c73250a3c7655bc82e4fa97cda34b2cc825390f900ca611656a` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/jellyfin@sha256:455a920a16227065b36c7bd7ed6850978b2ed89c6675741d1d08469e904e6a37` |
+| GHCR mirror | `ghcr.io/dgcosenza/jellyfin@sha256:455a920a16227065b36c7bd7ed6850978b2ed89c6675741d1d08469e904e6a37` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/jellyfin@sha256:455a920a16227065b36c7bd7ed6850978b2ed89c6675741d1d08469e904e6a37` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+25 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+26 more in CI artifacts).
 <!-- versions:end -->
 
 ---
