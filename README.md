@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A hardened, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Jellyfin](https://jellyfin.org/) — 100% open-source media server installed from the official GPG-verified Jellyfin Debian 13 repository with `jellyfin-ffmpeg8` and VAAPI drivers. Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (Media & Smart Home):** 100% free, open-source media server that organizes and streams your movies, TV shows, music, and live TV to browsers, TVs, and mobile apps with VAAPI hardware transcoding.
+
+A hardened, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Jellyfin](https://jellyfin.org/) - 100% open-source media server installed from the official GPG-verified Jellyfin Debian 13 repository with `jellyfin-ffmpeg8` and VAAPI drivers. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/jellyfin`](https://hub.docker.com/r/dgcosenza/jellyfin)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/jellyfin`](https://github.com/dgcosenza/jellyfin-docker/pkgs/container/jellyfin) (identical signed multi-arch digest)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/jellyfin`), **
 | `12` | Moving | Latest verified Jellyfin 12.x build. |
 | `latest` | Moving | Latest verified Jellyfin build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -196,5 +198,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/jellyfin-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Jellyfin):** `GPL-2.0-only` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/jellyfin-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/jellyfin/jellyfin/blob/master/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/jellyfin-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Jellyfin):** `GPL-2.0-only` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/jellyfin-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/jellyfin/jellyfin/blob/master/LICENSE).
